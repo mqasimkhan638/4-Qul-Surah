@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1002610680952",
+    "project_id": "qull-cf564",
+    "storage_bucket": "qull-cf564.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002610680952:android:d81ca8e83614c9f5a5b98d",
+        "android_client_info": {
+          "package_name": "com.example.qul_surah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdgV0DDkiEU_rUInFLnrZS2F0PHpJBHk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002610680952:android:44b8ab708bb4658fa5b98d",
+        "android_client_info": {
+          "package_name": "com.jkapps.qull"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdgV0DDkiEU_rUInFLnrZS2F0PHpJBHk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      },
+      "admob_app_id": "ca-app-pub-2408614506049729~2319942621"
+    }
+  ],
+  "configuration_version": "1"
+}
